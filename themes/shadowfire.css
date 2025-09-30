@@ -1,0 +1,104 @@
+/* Shadowfire Theme - Orange Red Fire */
+/* Instagram page theming - attribute-based selectors */
+html[data-spicy-theme="shadowfire"] body {
+  background: #140b0b !important;
+  color: #ffe9e0 !important;
+}
+
+html[data-spicy-theme="shadowfire"] header,
+html[data-spicy-theme="shadowfire"] nav,
+html[data-spicy-theme="shadowfire"] main,
+html[data-spicy-theme="shadowfire"] article,
+html[data-spicy-theme="shadowfire"] section {
+  background-color: #231010 !important;
+}
+
+html[data-spicy-theme="shadowfire"] div[role="dialog"],
+html[data-spicy-theme="shadowfire"] div[role="menu"],
+html[data-spicy-theme="shadowfire"] [data-visualcompletion="ignore-dynamic"] {
+  background-color: #2a1515 !important;
+  box-shadow: 0 0 22px rgba(255,69,0,0.45) !important;
+}
+
+html[data-spicy-theme="shadowfire"] a,
+html[data-spicy-theme="shadowfire"] button {
+  color: #ff6347 !important;
+}
+
+/* Popup theming - class-based selectors for popup.html */
+.theme-shadowfire {
+  background: linear-gradient(135deg, #2e1a0a 0%, #4e2b1b 50%, #ff4500 100%);
+}
+
+.theme-shadowfire .panel {
+  background: linear-gradient(135deg, #2e1a0a 0%, #4e2b1b 50%, #cc3700 100%);
+  border: 2px solid rgba(255, 69, 0, 0.4);
+}
+
+.theme-shadowfire .glow-text {
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.8),
+               0 0 20px rgba(255, 215, 0, 0.6),
+               0 0 30px rgba(255, 215, 0, 0.4);
+}
+
+.theme-shadowfire .power-toggle {
+  border-color: rgba(255, 69, 0, 0.5);
+}
+
+.theme-shadowfire .action-btn {
+  border-color: rgba(255, 69, 0, 0.3);
+}
+
+.theme-shadowfire .action-btn:hover {
+  background: rgba(255, 69, 0, 0.2);
+  border-color: #ff4500;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
+.theme-shadowfire .spinner-btn {
+  background: linear-gradient(45deg, #ff4500, #ff6347);
+  border-color: rgba(255, 69, 0, 0.5);
+  box-shadow: 0 0 25px rgba(255, 69, 0, 0.4);
+}
+
+.theme-shadowfire .theme-dropdown {
+  border-color: rgba(255, 69, 0, 0.3);
+}
+
+.theme-shadowfire .color-picker {
+  border-color: rgba(255, 69, 0, 0.3);
+}
+
+.theme-shadowfire .download-stats {
+  border-color: rgba(255, 69, 0, 0.2);
+}
+/* ==== PAGE THEME: SHADOWFIRE ==== */
+html[data-spicy-theme="shadowfire"] body {
+  background: linear-gradient(135deg, #2e1a0a 0%, #4e2b1b 50%, #ff4500 100%) !important;
+  color: #fff2e6 !important;
+}
+
+html[data-spicy-theme="shadowfire"] article,
+html[data-spicy-theme="shadowfire"] header,
+html[data-spicy-theme="shadowfire"] nav,
+html[data-spicy-theme="shadowfire"] section {
+  background: rgba(38, 18, 8, 0.6) !important;
+  border-color: rgba(255, 69, 0, 0.25) !important;
+}
+
+html[data-spicy-theme="shadowfire"] a,
+html[data-spicy-theme="shadowfire"] [role="button"] {
+  color: #ff9966 !important;
+}
+
+html[data-spicy-theme="shadowfire"] a:hover,
+html[data-spicy-theme="shadowfire"] [role="button"]:hover {
+  color: #ffd2b8 !important;
+}
+
+html[data-spicy-theme="shadowfire"] input,
+html[data-spicy-theme="shadowfire"] textarea {
+  background: rgba(54, 28, 12, 0.7) !important;
+  color: #fff8f0 !important;
+  border: 1px solid rgba(255, 69, 0, 0.35) !important;
+}

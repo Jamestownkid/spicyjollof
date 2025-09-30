@@ -1,0 +1,724 @@
+/* Perfect Extension Popup CSS - Uniform Design */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 320px;
+  height: 400px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13px;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  color: #ffffff;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Popup Container & Panel System */
+.popup-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  perspective: 1000px;
+}
+
+.panel {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, var(--primary-color, #1a1a2e) 0%, var(--accent-color, #16213e) 50%, var(--glow-color, #0f3460) 100%);
+  border: 2px solid rgba(123, 104, 238, 0.3);
+  border-radius: 16px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  transform-style: preserve-3d;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  backface-visibility: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.front-panel {
+  transform: rotateY(0deg);
+}
+
+.back-panel {
+  transform: rotateY(180deg);
+}
+
+.button-panel {
+  transform: rotateY(180deg);
+}
+
+.popup-container.flipped .front-panel {
+  transform: rotateY(-180deg);
+}
+
+.popup-container.flipped .back-panel {
+  transform: rotateY(0deg);
+}
+
+/* Active State Glow */
+.popup-container.active {
+  animation: pulse 2s infinite;
+}
+
+/* Header - UNIFORM */
+.header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.glow-text {
+  text-shadow: 0 0 15px var(--glow-color, rgba(123, 104, 238, 0.8)),
+               0 0 25px var(--glow-color, rgba(123, 104, 238, 0.6));
+}
+
+/* Content - UNIFORM SPACING */
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  justify-content: space-evenly;
+}
+
+/* FRONT PANEL STYLES */
+
+/* Main Power Toggle */
+.main-toggle {
+  display: flex;
+  justify-content: center;
+}
+
+.power-btn {
+  padding: 14px 28px;
+  background: rgba(244, 67, 54, 0.2);
+  border: 2px solid #f44336;
+  border-radius: 50px;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 0 20px rgba(244, 67, 54, 0.4);
+  width: 100%;
+}
+
+.power-btn.active {
+  background: rgba(76, 175, 80, 0.2);
+  border-color: #4caf50;
+  box-shadow: 0 0 20px rgba(76, 175, 80, 0.4);
+}
+
+.power-btn:hover {
+  transform: scale(1.02);
+}
+
+/* Status Display */
+.status-display {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  border: 2px solid var(--front-button-color);
+  box-shadow: 0 0 15px var(--front-button-glow);
+}
+
+.status-text {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+}
+
+.status-indicator {
+  font-size: 12px;
+  color: var(--glow-color, #00ffff);
+  font-weight: 600;
+}
+
+/* Action Buttons Grid - IMPROVED */
+.action-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 10px;
+}
+
+.action-btn {
+  padding: 12px 8px;
+  background: var(--front-button-color) !important;
+  border: 1px solid var(--front-button-border) !important;
+  border-radius: 10px;
+  color: #ffffff !important;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.action-btn:hover {
+  background: var(--front-button-hover) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px var(--front-button-glow);
+}
+
+/* Instagram Button - USES SAME BUTTON COLORS AS OTHER BUTTONS */
+/* Inherits from .action-btn - no additional styling needed */
+
+/* Sparkly Button - WHITE WITH GLOW */
+.sparkly-btn {
+  background: #FFFFFF !important; /* White background */
+  border: 2px solid #E0E0E0 !important;
+  color: #FFFFFF !important; /* White text for symmetry */
+  font-weight: 700;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+  grid-column: 1 / -1; /* Span all columns */
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.8); /* Add black text shadow for readability */
+}
+
+.sparkly-btn:hover {
+  background: #F5F5F5 !important; /* Light gray on hover */
+  color: #000000 !important; /* Black text on hover for better contrast */
+  text-shadow: none; /* Remove shadow on hover */
+  box-shadow: 0 0 35px rgba(255, 255, 255, 1);
+  transform: translateY(-4px) scale(1.08);
+}
+
+/* Sparkly button glow effect removed after click */
+.sparkly-btn.glow-removed {
+  box-shadow: none !important;
+}
+
+.sparkly-btn.glow-removed:hover {
+  box-shadow: none !important;
+}
+
+/* BACK PANEL STYLES - UNIFORM */
+
+/* Theme Section */
+.theme-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}
+
+.theme-section label {
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  min-width: 60px;
+}
+
+.theme-dropdown {
+  flex: 1;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.theme-dropdown.compact {
+  flex: 0 0 140px;
+}
+
+.save-btn {
+  padding: 10px 16px;
+  background: #4CAF50;
+  border: 1px solid #45a049;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.save-btn:hover {
+  background: #45a049;
+  transform: translateY(-1px);
+}
+
+.save-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.theme-dropdown option {
+  background: #1a1a2e;
+  color: #ffffff;
+}
+
+/* Color Section */
+.color-section {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.color-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  gap: 8px;
+}
+
+.color-row:last-of-type {
+  margin-bottom: 16px;
+}
+
+.color-row label {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 500;
+}
+
+.color-picker {
+  width: 50px;
+  height: 30px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  cursor: pointer;
+  background: none;
+}
+
+.color-label {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.6);
+  font-style: italic;
+  min-width: 80px;
+  text-align: right;
+}
+
+.apply-btn {
+  width: 100%;
+  padding: 12px;
+  background: #9C27B0 !important; /* Solid purple */
+  border: 1px solid #7B1FA2 !important;
+  border-radius: 10px;
+  color: #ffffff !important;
+  font-weight: 600;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.apply-btn:hover {
+  background: #7B1FA2 !important; /* Darker purple on hover */
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(156, 39, 176, 0.3);
+}
+
+/* NEW: Dual Button Layout */
+.dual-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.apply-btn-left {
+  border-radius: 10px 10px 10px 10px;
+}
+
+.apply-btn-right {
+  border-radius: 10px 10px 10px 10px;
+}
+
+.apply-btn.instagram-btn {
+  background: linear-gradient(45deg, #E4405F, #833AB4);
+  font-weight: 700;
+}
+
+.apply-btn.instagram-btn:hover {
+  background: linear-gradient(45deg, #833AB4, #405DE6);
+  box-shadow: 0 6px 20px rgba(228, 64, 95, 0.4);
+}
+
+/* Button Color Section */
+.button-color-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.button-color-section label {
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  min-width: 80px;
+}
+
+/* Button Preview */
+.button-preview {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.button-preview h3 {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.preview-btn {
+  display: block;
+  width: 100%;
+  margin-bottom: 8px;
+  padding: 10px;
+  font-size: 11px;
+  border-radius: 8px;
+  cursor: default;
+}
+
+.preview-btn:last-child {
+  margin-bottom: 0;
+}
+
+/* Back Actions */
+.back-actions {
+  display: flex;
+  justify-content: center;
+}
+
+.back-btn {
+  padding: 12px 24px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-1px);
+}
+
+.back-btn.danger {
+  border-color: rgba(244, 67, 54, 0.5);
+  background: rgba(244, 67, 54, 0.1);
+}
+
+.back-btn.danger:hover {
+  background: rgba(244, 67, 54, 0.2);
+  border-color: #f44336;
+  box-shadow: 0 6px 20px rgba(244, 67, 54, 0.3);
+}
+
+/* Spinning Image Overlay */
+.spinning-image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.8);
+  z-index: 1000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.1s ease-in-out;
+  border-radius: 16px;
+}
+
+.spinning-image-overlay.show {
+  opacity: 1;
+}
+
+.spinning-image {
+  max-width: 80px;
+  max-height: 80px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  animation: imageRotate 1s linear infinite;
+}
+
+@keyframes imageRotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes imageRotateReverse {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-360deg); }
+}
+
+@keyframes spinClockwise {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(1080deg); }
+}
+
+@keyframes spinCounterClockwise {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-1080deg); }
+}
+
+/* Spinner Button - UNIFORM WITH FIXED POSITIONING */
+.spinner-section {
+  text-align: center;
+  margin-top: auto;
+  padding-top: 15px; /* Reduced padding */
+  position: relative;
+  height: 60px; /* Fixed height to prevent expansion */
+}
+
+.spinner-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 20px; /* Reduced padding */
+  background: linear-gradient(45deg, #8a2be2, #4b0082);
+  border: 2px solid rgba(138, 43, 226, 0.5);
+  border-radius: 50px;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 10px; /* Smaller font */
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 6px 20px rgba(138, 43, 226, 0.4);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.spinner-btn:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 25px rgba(138, 43, 226, 0.6);
+}
+
+.spinner-btn.spinning {
+  animation: spin 2s ease-in-out;
+}
+
+.spinner-btn.spinning-clockwise {
+  animation: spinClockwise 1s ease-in-out;
+}
+
+.spinner-btn.spinning-counter {
+  animation: spinCounterClockwise 1s ease-in-out;
+}
+
+.spinning-image.reverse {
+  animation: imageRotateReverse 1s linear infinite;
+}
+
+.spinner-icon {
+  font-size: 14px;
+}
+
+/* Extension Disabled State */
+.extension-disabled .action-btn:not(.power-btn) {
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.extension-disabled .status-display {
+  opacity: 0.5;
+}
+
+/* Animations */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(1080deg); }
+}
+
+@keyframes pulse {
+  0% { 
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3), 0 0 20px var(--glow-color, rgba(123, 104, 238, 0.4));
+    border-color: var(--primary-color, rgba(123, 104, 238, 0.3));
+  }
+  50% { 
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4), 0 0 30px var(--glow-color, rgba(123, 104, 238, 0.8));
+    border-color: var(--accent-color, rgba(123, 104, 238, 0.6));
+  }
+  100% { 
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3), 0 0 20px var(--glow-color, rgba(123, 104, 238, 0.4));
+    border-color: var(--primary-color, rgba(123, 104, 238, 0.3));
+  }
+}
+
+@keyframes instagram-pulse {
+  0% { box-shadow: 0 0 10px rgba(228, 64, 95, 0.3); }
+  50% { box-shadow: 0 0 20px rgba(228, 64, 95, 0.6); }
+  100% { box-shadow: 0 0 10px rgba(228, 64, 95, 0.3); }
+}
+
+@keyframes sparkly-glow {
+  0% { 
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.6), 0 0 50px rgba(255, 215, 0, 0.3);
+  }
+  100% { 
+    box-shadow: 0 0 35px rgba(255, 215, 0, 0.8), 0 0 70px rgba(255, 215, 0, 0.5);
+  }
+}
+
+/* Theme Variables */
+:root {
+  --primary-color: #FF6B9D;
+  --accent-color: #4DA3E0;
+  --glow-color: #FF6B9D;
+  
+  /* Dedicated Button Colors (separate from themes) */
+  --front-button-color: #9C27B0;
+  --front-button-border: #7B1FA2;
+  --front-button-hover: #7B1FA2;
+  --front-button-glow: rgba(156, 39, 176, 0.4);
+  
+  /* Instagram Colors (separate from themes) */
+  --instagram-color: #E4405F;
+}
+
+/* Theme Classes */
+.theme-voidstorm {
+  --primary-color: #6a5acd;
+  --accent-color: #483d8b;
+  --glow-color: #9370db;
+}
+
+.theme-cyberpulse {
+  --primary-color: #00bfff;
+  --accent-color: #1e90ff;
+  --glow-color: #00ffff;
+}
+
+.theme-neondream {
+  --primary-color: #ff1493;
+  --accent-color: #da70d6;
+  --glow-color: #ff69b4;
+}
+
+.theme-shadowfire {
+  --primary-color: #ff4500;
+  --accent-color: #ff6347;
+  --glow-color: #ffd700;
+}
+
+
+/* Panel Interaction States */
+.front-panel { 
+  pointer-events: auto; 
+  z-index: 2; 
+}
+
+.back-panel { 
+  pointer-events: none; 
+  z-index: 1; 
+}
+
+.popup-container.flipped .front-panel { 
+  pointer-events: none; 
+  z-index: 1; 
+}
+
+.popup-container.flipped .back-panel { 
+  pointer-events: auto; 
+  z-index: 2; 
+}
+
+/* Performance Optimizations */
+.panel {
+  will-change: transform;
+  transform-origin: 50% 50%;
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+button:focus-visible {
+  outline: 2px solid var(--glow-color);
+  outline-offset: 2px;
+}
+
+/* Button Color Schemes */
+.button-scheme-green .action-btn, .button-scheme-green .apply-btn {
+  background: #4CAF50 !important;
+  border-color: #45a049 !important;
+}
+.button-scheme-green .action-btn:hover, .button-scheme-green .apply-btn:hover {
+  background: #45a049 !important;
+}
+
+.button-scheme-blue .action-btn, .button-scheme-blue .apply-btn {
+  background: #2196F3 !important;
+  border-color: #1976D2 !important;
+}
+.button-scheme-blue .action-btn:hover, .button-scheme-blue .apply-btn:hover {
+  background: #1976D2 !important;
+}
+
+.button-scheme-purple .action-btn, .button-scheme-purple .apply-btn {
+  background: #9C27B0 !important;
+  border-color: #7B1FA2 !important;
+}
+.button-scheme-purple .action-btn:hover, .button-scheme-purple .apply-btn:hover {
+  background: #7B1FA2 !important;
+}
+
+.button-scheme-orange .action-btn, .button-scheme-orange .apply-btn {
+  background: #FF9800 !important;
+  border-color: #F57C00 !important;
+}
+.button-scheme-orange .action-btn:hover, .button-scheme-orange .apply-btn:hover {
+  background: #F57C00 !important;
+}
+
+.button-scheme-red .action-btn, .button-scheme-red .apply-btn {
+  background: #F44336 !important;
+  border-color: #D32F2F !important;
+}
+.button-scheme-red .action-btn:hover, .button-scheme-red .apply-btn:hover {
+  background: #D32F2F !important;
+}
+
+.button-scheme-teal .action-btn, .button-scheme-teal .apply-btn {
+  background: #009688 !important;
+  border-color: #00796B !important;
+}
+.button-scheme-teal .action-btn:hover, .button-scheme-teal .apply-btn:hover {
+  background: #00796B !important;
+}

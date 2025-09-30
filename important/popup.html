@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spicy Jollof</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup-container">
+    
+    <!-- SPINNING IMAGE OVERLAY -->
+    <div id="spinning-image-overlay" class="spinning-image-overlay">
+      <img src="../icons/image.png" alt="Spinning Image" class="spinning-image">
+    </div>
+    
+    <!-- FRONT PANEL -->
+    <div id="front-panel" class="panel front-panel">
+      <div class="header">
+        <h1 class="title glow-text">🌶️ SPICY JOLLOF</h1>
+      </div>
+      
+      <div class="content">
+        <div class="main-toggle">
+          <button id="power-toggle" class="power-btn active">
+            <span class="toggle-text">READY TO RUMBLE: ON</span>
+          </button>
+        </div>
+        
+        <div class="status-display">
+          <span class="status-text">Active Tabs: <span id="tab-count">0</span></span>
+          <span class="status-indicator" id="status-text">Ready</span>
+        </div>
+        
+        <div class="action-buttons">
+          <button id="apply-instagram-btn" class="action-btn instagram-btn">
+            Apply to Instagram
+          </button>
+          <button id="refresh-btn" class="action-btn">
+            Refresh
+          </button>
+          <button id="reset-btn" class="action-btn">
+            Reset
+          </button>
+          <button id="site-btn" class="action-btn sparkly-btn">
+            sparklylabz.com
+          </button>
+        </div>
+      </div>
+      
+      <div class="spinner-section">
+        <button id="spinner-front" class="spinner-btn">
+          <span class="spinner-icon">⚡</span> SPINNER <span class="spinner-icon">⚡</span>
+        </button>
+      </div>
+    </div>
+    
+    <!-- BACK PANEL -->
+    <div id="back-panel" class="panel back-panel">
+      <div class="header">
+        <h1 class="title glow-text">SETTINGS</h1>
+      </div>
+      
+      <div class="content">
+        <div class="theme-section">
+          <label>Theme:</label>
+          <select id="theme-dropdown" class="theme-dropdown compact">
+            <option value="voidstorm">Voidstorm</option>
+            <option value="cyberpulse">Cyberpulse</option>
+            <option value="neondream">Neondream</option>
+            <option value="shadowfire">Shadowfire</option>
+          </select>
+          <button id="save-settings-btn" class="save-btn">Save</button>
+        </div>
+        
+        <div class="color-section">
+          <div class="color-row">
+            <label>Primary:</label>
+            <input type="color" id="primary-color" class="color-picker" value="#FF6B9D">
+            <span class="color-label">Extension</span>
+          </div>
+          <div class="color-row">
+            <label>Secondary:</label>
+            <input type="color" id="accent-color" class="color-picker" value="#4DA3E0">
+            <span class="color-label">Extension</span>
+          </div>
+          <div class="color-row">
+            <label>Buttons:</label>
+            <input type="color" id="buttons-color" class="color-picker" value="#9C27B0">
+            <span class="color-label">Front Buttons</span>
+          </div>
+          <div class="color-row">
+            <label>Instagram:</label>
+            <input type="color" id="instagram-color" class="color-picker" value="#E4405F">
+            <span class="color-label">Instagram CSS</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="spinner-section">
+        <button id="spinner-back" class="spinner-btn">
+          <span class="spinner-icon">⚡</span> SPINNER <span class="spinner-icon">⚡</span>
+        </button>
+      </div>
+    </div>
+    
+    <!-- THIRD PANEL - BUTTON COLORS -->
+    <div id="button-panel" class="panel button-panel">
+      <div class="header">
+        <h1 class="title glow-text">BUTTON COLORS</h1>
+      </div>
+      
+      <div class="content">
+        <div class="button-color-section">
+          <label>Button Color Scheme:</label>
+          <select id="button-color-dropdown" class="theme-dropdown">
+            <option value="green">Green</option>
+            <option value="blue">Ocean Blue</option>
+            <option value="purple" selected>Royal Purple (Default)</option>
+            <option value="orange">Sunset Orange</option>
+            <option value="red">Fire Red</option>
+            <option value="teal">Teal Mint</option>
+          </select>
+        </div>
+        
+        <div class="button-preview">
+          <h3>Preview:</h3>
+          <button class="preview-btn action-btn">Sample Button</button>
+          <button class="preview-btn apply-btn">Apply Button</button>
+          <button class="preview-btn instagram-btn">Instagram Button</button>
+        </div>
+        
+        <div class="back-actions">
+          <button id="apply-button-colors" class="back-btn">
+            Apply Button Colors
+          </button>
+        </div>
+      </div>
+      
+      <div class="spinner-section">
+        <button id="spinner-button" class="spinner-btn">
+          <span class="spinner-icon">⚡</span> SPINNER <span class="spinner-icon">⚡</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  
+  <script src="logger.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

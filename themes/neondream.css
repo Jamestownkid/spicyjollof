@@ -1,0 +1,77 @@
+/* Neondream Theme - Pink Purple Neon */
+.theme-neondream {
+  background: linear-gradient(135deg, #2e0a2e 0%, #4e1b4e 50%, #ff1493 100%);
+}
+
+.theme-neondream .panel {
+  background: linear-gradient(135deg, #2e0a2e 0%, #4e1b4e 50%, #8b008b 100%);
+  border: 2px solid rgba(255, 20, 147, 0.4);
+}
+
+.theme-neondream .glow-text {
+  text-shadow: 0 0 10px rgba(255, 105, 180, 0.8),
+               0 0 20px rgba(255, 105, 180, 0.6),
+               0 0 30px rgba(255, 105, 180, 0.4);
+}
+
+.theme-neondream .power-toggle {
+  border-color: rgba(255, 20, 147, 0.5);
+}
+
+.theme-neondream .action-btn {
+  border-color: rgba(255, 20, 147, 0.3);
+}
+
+.theme-neondream .action-btn:hover {
+  background: rgba(255, 20, 147, 0.2);
+  border-color: #ff1493;
+  box-shadow: 0 0 15px rgba(255, 105, 180, 0.4);
+}
+
+.theme-neondream .spinner-btn {
+  background: linear-gradient(45deg, #ff1493, #da70d6);
+  border-color: rgba(255, 20, 147, 0.5);
+  box-shadow: 0 0 25px rgba(255, 20, 147, 0.4);
+}
+
+.theme-neondream .theme-dropdown {
+  border-color: rgba(255, 20, 147, 0.3);
+}
+
+.theme-neondream .color-picker {
+  border-color: rgba(255, 20, 147, 0.3);
+}
+
+.theme-neondream .download-stats {
+  border-color: rgba(255, 20, 147, 0.2);
+}
+/* ==== PAGE THEME: NEONDREAM ==== */
+html[data-spicy-theme="neondream"] body {
+  background: linear-gradient(135deg, #2e0a2e 0%, #4e1b4e 50%, #ff1493 100%) !important;
+  color: #ffe9f6 !important;
+}
+
+html[data-spicy-theme="neondream"] article,
+html[data-spicy-theme="neondream"] header,
+html[data-spicy-theme="neondream"] nav,
+html[data-spicy-theme="neondream"] section {
+  background: rgba(40, 8, 46, 0.6) !important;
+  border-color: rgba(255, 20, 147, 0.25) !important;
+}
+
+html[data-spicy-theme="neondream"] a,
+html[data-spicy-theme="neondream"] [role="button"] {
+  color: #ff8ad1 !important;
+}
+
+html[data-spicy-theme="neondream"] a:hover,
+html[data-spicy-theme="neondream"] [role="button"]:hover {
+  color: #ffc1e8 !important;
+}
+
+html[data-spicy-theme="neondream"] input,
+html[data-spicy-theme="neondream"] textarea {
+  background: rgba(50, 10, 58, 0.7) !important;
+  color: #fff2fa !important;
+  border: 1px solid rgba(255, 20, 147, 0.35) !important;
+}

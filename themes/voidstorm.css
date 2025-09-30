@@ -1,0 +1,85 @@
+/* Voidstorm Theme - Dark Purple Storm */
+.theme-voidstorm {
+  background: linear-gradient(135deg, #1a0b2e 0%, #2d1b4e 50%, #4a148c 100%);
+}
+
+.theme-voidstorm .panel {
+  background: linear-gradient(135deg, #1a0b2e 0%, #2d1b4e 50%, #4a148c 100%);
+  border: 2px solid rgba(106, 90, 205, 0.4);
+}
+
+.theme-voidstorm .glow-text {
+  text-shadow: 0 0 10px rgba(147, 112, 219, 0.8),
+               0 0 20px rgba(147, 112, 219, 0.6),
+               0 0 30px rgba(147, 112, 219, 0.4);
+}
+
+.theme-voidstorm .power-toggle {
+  border-color: rgba(106, 90, 205, 0.5);
+}
+
+.theme-voidstorm .action-btn {
+  border-color: rgba(106, 90, 205, 0.3);
+}
+
+.theme-voidstorm .action-btn:hover {
+  background: rgba(106, 90, 205, 0.2);
+  border-color: #6a5acd;
+  box-shadow: 0 0 15px rgba(147, 112, 219, 0.4);
+}
+
+.theme-voidstorm .spinner-btn {
+  background: linear-gradient(45deg, #6a5acd, #483d8b);
+  border-color: rgba(106, 90, 205, 0.5);
+  box-shadow: 0 0 25px rgba(106, 90, 205, 0.4);
+}
+
+.theme-voidstorm .theme-dropdown {
+  border-color: rgba(106, 90, 205, 0.3);
+}
+
+.theme-voidstorm .color-picker {
+  border-color: rgba(106, 90, 205, 0.3);
+}
+
+.theme-voidstorm .download-stats {
+  border-color: rgba(106, 90, 205, 0.2);
+}
+
+
+/* ==== PAGE THEME: VOIDSTORM (applies on instagram.com) ==== */
+html[data-spicy-theme="voidstorm"] body {
+  background: linear-gradient(135deg, #1a0b2e 0%, #2d1b4e 50%, #4a148c 100%) !important;
+  color: #e7e1ff !important;
+}
+
+/* Subtle card/backgrounds */
+html[data-spicy-theme="voidstorm"] article,
+html[data-spicy-theme="voidstorm"] header,
+html[data-spicy-theme="voidstorm"] nav,
+html[data-spicy-theme="voidstorm"] section {
+  background: rgba(20, 10, 30, 0.6) !important;
+  border-color: rgba(106, 90, 205, 0.25) !important;
+}
+
+/* Links / CTAs */
+html[data-spicy-theme="voidstorm"] a,
+html[data-spicy-theme="voidstorm"] [role="button"] {
+  color: #b69cff !important;
+}
+
+/* Accents (hover/focus) */
+html[data-spicy-theme="voidstorm"] a:hover,
+html[data-spicy-theme="voidstorm"] [role="button"]:hover {
+  color: #d4c6ff !important;
+  outline: none !important;
+  text-decoration: none !important;
+}
+
+/* Inputs */
+html[data-spicy-theme="voidstorm"] input,
+html[data-spicy-theme="voidstorm"] textarea {
+  background: rgba(30, 18, 50, 0.7) !important;
+  color: #f3edff !important;
+  border: 1px solid rgba(106, 90, 205, 0.35) !important;
+}

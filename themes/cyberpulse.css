@@ -1,0 +1,78 @@
+/* Cyberpulse Theme - Electric Blue Cyber */
+.theme-cyberpulse {
+  background: linear-gradient(135deg, #0a1a2e 0%, #1e3a5f 50%, #00bfff 100%);
+}
+
+.theme-cyberpulse .panel {
+  background: linear-gradient(135deg, #0a1a2e 0%, #1e3a5f 50%, #003d82 100%);
+  border: 2px solid rgba(0, 191, 255, 0.4);
+}
+
+.theme-cyberpulse .glow-text {
+  text-shadow: 0 0 10px rgba(0, 255, 255, 0.8),
+               0 0 20px rgba(0, 255, 255, 0.6),
+               0 0 30px rgba(0, 255, 255, 0.4);
+}
+
+.theme-cyberpulse .power-toggle {
+  border-color: rgba(0, 191, 255, 0.5);
+}
+
+.theme-cyberpulse .action-btn {
+  border-color: rgba(0, 191, 255, 0.3);
+}
+
+.theme-cyberpulse .action-btn:hover {
+  background: rgba(0, 191, 255, 0.2);
+  border-color: #00bfff;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.4);
+}
+
+.theme-cyberpulse .spinner-btn {
+  background: linear-gradient(45deg, #00bfff, #1e90ff);
+  border-color: rgba(0, 191, 255, 0.5);
+  box-shadow: 0 0 25px rgba(0, 191, 255, 0.4);
+}
+
+.theme-cyberpulse .theme-dropdown {
+  border-color: rgba(0, 191, 255, 0.3);
+}
+
+.theme-cyberpulse .color-picker {
+  border-color: rgba(0, 191, 255, 0.3);
+}
+
+.theme-cyberpulse .download-stats {
+  border-color: rgba(0, 191, 255, 0.2);
+}
+
+/* ==== PAGE THEME: CYBERPULSE ==== */
+html[data-spicy-theme="cyberpulse"] body {
+  background: linear-gradient(135deg, #0a1a2e 0%, #1e3a5f 50%, #00bfff 100%) !important;
+  color: #e6fbff !important;
+}
+
+html[data-spicy-theme="cyberpulse"] article,
+html[data-spicy-theme="cyberpulse"] header,
+html[data-spicy-theme="cyberpulse"] nav,
+html[data-spicy-theme="cyberpulse"] section {
+  background: rgba(8, 24, 44, 0.6) !important;
+  border-color: rgba(0, 191, 255, 0.25) !important;
+}
+
+html[data-spicy-theme="cyberpulse"] a,
+html[data-spicy-theme="cyberpulse"] [role="button"] {
+  color: #6fe0ff !important;
+}
+
+html[data-spicy-theme="cyberpulse"] a:hover,
+html[data-spicy-theme="cyberpulse"] [role="button"]:hover {
+  color: #aaf1ff !important;
+}
+
+html[data-spicy-theme="cyberpulse"] input,
+html[data-spicy-theme="cyberpulse"] textarea {
+  background: rgba(10, 30, 55, 0.7) !important;
+  color: #e6fbff !important;
+  border: 1px solid rgba(0, 191, 255, 0.35) !important;
+}
